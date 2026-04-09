@@ -1,0 +1,346 @@
+:root{
+    --verde1:#1FB82B;
+    --verde2:#308F38;
+    --verde3:#00E013;
+    --verde4:#356139;
+    --verde5:#253827;
+    --verde6:#2F3830;
+}
+
+html {
+  box-sizing: border-box;
+}
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+@media (min-width: 760ox) {
+  
+}
+
+.abril-fatface-regular {
+  font-family: "Abril Fatface", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+html{font-size: 62.5%;}
+
+body{font-size: 16px;
+font-family: "Abril Fatface", serif;
+background-image: linear-gradient(to top,#308F38 0%,#69b81f 100%);
+}
+
+h1{
+    text-align: center;
+    font-size: 2rem;
+    width: 3.8rem;
+}
+
+h1,h2,h3{
+    text-align: center;
+    color: #253827;
+}
+
+span{
+    font-size: 2rem;
+}
+
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--verde2);
+}
+.titulo span{
+    font-size: 3.8rem;
+    color: var(--verde4);
+}
+.contenedor{
+    width: 120rem;
+    margin: 0 auto;
+}
+.nav-bg{
+    width: 120rem;
+    margin: 0 auto;
+}
+.navegacion-principal{
+    background-color: #2F3830;
+}
+.navegacion-principal{
+    color: #1FB82B;
+    padding: 1rem;
+    display:flex;
+    justify-content: space-between;
+}
+@media (min-width: 768px) {
+  .navegacion-principal{ 
+    background-color: #00E013;
+    justify-content: space-between;
+  } 
+}
+.navegacion-principal a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.navegacion-principal a:hover{
+    color:beige;
+    font-size: 2rem;
+    background-color: var(--verde4);
+    font-weight: 500;
+    padding: 1rem;
+    border-radius: 5px;
+}
+.hero{
+    background-image: url(../img/Banner.jpg);
+    background-size: cover;
+    height: 450px;
+    position: relative;
+    margin-bottom: 2rem;
+}   
+
+.contenido-hero{
+    position: absolute;
+    background-color: rgba(17, 142, 173, 0.336);
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+.contenido-hero h2{
+    color: #ffffff;
+}
+
+.contenido-hero p{
+    color: #ffffff;
+}
+
+.boton{ 
+    background-color: var(--verde3);
+    color: var(--verde4);
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 22%;
+    text-align: center;
+}
+
+.boton:hover{
+    background-color: #3facdf;
+    color: #ffffff;
+}
+
+.sombra{
+    background-color: #55bd40;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.servicio{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.servicios{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicios h3{
+    color: var(--verde2)
+}
+
+.servicios p{
+    line-height: 2;
+    text-align: center;
+}
+
+.servicios .icono{
+    height: 15rem;
+    width: 15rem;
+    background-color: var(--verde5);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Esto es de las nuevas cosas pq si no me pierdo*/
+.icono{
+    height: 15rem;
+    width: 15rem;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--verde5);
+}
+
+.icono img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 20%;
+}
+
+
+.servicios img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+
+.mundo .servicios img{
+    width: 100%;
+    height: 520px;
+    object-fit: cover;
+    border-radius: 1rem;
+}
+
+.mundo .servicio{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(25rem, 1fr));
+    gap: 2rem;
+}
+
+.servicios{
+    overflow: hidden;
+}
+
+.contacto h2{
+    text-align: center;
+    margin-top: 2rem;
+}
+
+
+
+
+
+
+
+
+
+.formulario{
+    background-color: var(--verde1);
+    width: min(60rem, 100%);
+    margin: 0 auto;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.formulario legend{
+    text-align: center;
+    color: white;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+    text-transform: uppercase;
+}
+.contenedor-campos{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.campo{
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label{
+    color: rgb(119, 255, 135);
+    margin-bottom: .5rem;
+    font-family: "Abril Fatface", serif;
+}
+
+.campo input,
+.campo textarea{
+    padding: 1rem;
+    border: none;
+    border-radius: .5rem;
+}
+
+.campo textarea{
+    height: 15rem;
+}
+
+.boton-enviar{
+    background-color: #405627;
+    color: #81c84a;
+    padding: 1rem 3rem;
+    border: none;
+    border-radius: 2rem;
+    font-weight: bold;
+    margin-top: 2rem;
+    cursor: pointer;
+}
+
+.boton-enviar:hover{
+    background-color: var(--verde6);
+}
+
+
+.alinear-derecha{
+    display: flex;
+    justify-content: flex-start;
+}
+
+fieldset{
+    border: none;
+    padding: 2rem;
+}
+
+.titulo-personajes a{
+    text-decoration: none;
+    color: #253827;
+}
+
+.titulo-personajes a:hover{
+    color: var(--verde1);
+}
+
+
+
+.servicios h3 a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.servicios h3 a:hover{
+    color: var(--verde1);
+}
+
+
+.card-teoria{
+    text-align: center;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card-teoria img{
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.boton-teoria{
+    display: inline-block;
+    margin-top: 1rem;
+    background-color: #253827;
+    color: #1FB82B;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    border-radius: 1rem;
+}
